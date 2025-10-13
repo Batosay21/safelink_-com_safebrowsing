@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt_br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> SafeLinks - Meu Perfil </title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="shortcut icon" href="../SafeLinks_Favicon_Logo.png">
+
+    <link rel="stylesheet" href="perfil.css">
+    <link rel="stylesheet" href="../navBarStyle.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navBarElemento" id="navBarElementoId"> <!-- HOMEPAGE: NAVBAR -->
+        <div class="navBarContainer"> 
+        <div class="navBarLogo" id="navBarLogoId"><a href="#"> SafeLinks </a></div> <!-- HOMEPAGE: NAVBAR, LOGO -->
+            <ul class="navBarLinks" id="navBarLinksId"> <!-- HOMEPAGE: NAVBAR, ÍCONES COM LINKS -->
+                <li><a href="../index.html"><i class="fas fa-home"></i> Início </a></li>
+                <li><a href="#"><i class="fa fa-bell" id="notificacoesIcone"></i> Notificações </a></li> <!-- HOMEPAGE: NAVBAR, LINK => NOTIFICAÇÕES -->
+                <li><a href="sobre.html"><i class="fa-solid fa-circle-info"></i> Sobre </a></li> <!-- HOMEPAGE: NAVBAR, LINK => SOBRE -->
+                <li><a href="dicas.html"><i class="fa-solid fa-lightbulb"></i> Dicas </a></li>
+                <li class="modoEscuroClaroElemento" id="modoEscuroClaroElementoId"><i class="fas fa-moon"></i></li> <!-- <= CONCERTO NESCESSÁRIO! -->
+            </ul>
+            <div class="menuHamburguerElemento" id="menuHamburguerElementoId"> <!-- HOMEPAGE: NAVBAR, MENU HAMBURGUER -->
+                <i class="fas fa-bars"></i> <!-- ÍCONE, MENU HAMBURGUER -->
+            </div>
+        </div>
+    </nav>
+    <div class="perfilContainer">
+        <nav class="perfilNavbarEsquerdo" id="perfilNavbarEsquerdoID"> <!-- PERFIL: NAVBAR LATERAL ESQUERDO -->
+            <div class="perfilNavbarEsquerdoDiv" id="perfilNavbarEsquerdoDivID">
+                <button> PERFIL <i class="fa-solid fa-angle-up" id="perfilNavbarEsquerdoButtonArrowIcon"></i> </button>   
+                <ul class="perfilNavbarEsquerdoPerfilUl" id="perfilNavbarEsquerdoPerfilUlID">
+                    <li> <i class="fa-regular fa-id-card"></i> Meus Dados </li>
+                    <li> <i class="fas fa-heart"></i> Favoritos </li>
+                    <li> <i class="fas fa-history"></i> Histórico </li>
+                </ul>
+            </div>
+        </nav>
+        <div class="perfilDados" id="perfilDadosID">
+            <p class="voltarPerfilUlTexto" id="voltarPerfilUlTextoID"></p>
+            <div class="voltarPerfilUl" id="voltarPerfilUlID">
+                <i class="fa-solid fa-angle-left"></i>
+                VOLTAR
+            </div>
+        </div>
+    </div>
+</body>
+<script src="perfil.js"></script>
+<script src="../script.js"></script>
+<script src="../theme.js"></script>
+</html>
